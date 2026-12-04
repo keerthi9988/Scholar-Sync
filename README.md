@@ -47,6 +47,4 @@ Course: Computational Thinking and Programming
 
 Academic Year: 2026–27
 
----
-*Developed as an academic project.*
-
+@prasadaparna986
